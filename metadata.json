@@ -1,0 +1,6 @@
+{
+  "name": "Street Animal Rescue",
+  "description": "Report, track, refer, and rescue injured, sick, abandoned, and vulnerable street animals offline with case management, GPS, organizations directory, referrals, PDF reports, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

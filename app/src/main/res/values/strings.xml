@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Street Animal Rescue</string>
+    <string name="app_tagline">Report. Track. Refer. Rescue.</string>
+    <string name="safety_reminder">Always maintain a safe distance from injured, frightened, or aggressive animals. Do not attempt dangerous rescues yourself. Contact qualified animal rescue professionals.</string>
+    <string name="offline_notice">Local data is stored privately on this device and is not automatically synchronized across devices. Export regular JSON backups in Settings.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_referrals">Referrals</string>
+    <string name="nav_organizations">Organizations</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_new_report">New Report</string>
+    <string name="demo_org_badge">FICTIONAL DEMO RECORD</string>
+    <string name="error_invalid_backup">Invalid or corrupted backup file. Existing records were not modified.</string>
+</resources>
